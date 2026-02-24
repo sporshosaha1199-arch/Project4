@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Job Application Tracker</title>
+    <link rel="stylesheet" href="./src/style.css">
+  </head>
+  <body class="bg-slate-50 font-sans text-slate-900 pb-20">
+    
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      
+      <h1 class="text-3xl font-bold text-slate-900 mb-8">Job Application Tracker</h1>
+
+      <!-- Dashboard Stats -->
+      <section class="mb-12">
+        <h2 class="text-2xl font-bold mb-6 text-slate-800">Dashboard</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          
+          <!-- Total Card -->
+          <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 flex flex-col justify-between h-32 transition-all hover:shadow-md">
+            <h3 class="text-slate-500 text-sm font-medium uppercase tracking-wider">Total </h3>
+            <div id="total-count" class="text-4xl font-bold text-indigo-600 mt-2">0</div>
+          </div>
+
+          <!-- Interview Card -->
+          <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 flex flex-col justify-between h-32 transition-all hover:shadow-md">
+            <h3 class="text-slate-500 text-sm font-medium uppercase tracking-wider">Interview</h3>
+            <div id="interview-count" class="text-4xl font-bold text-emerald-600 mt-2">0</div>
+          </div>
+
+          <!-- Rejected Card -->
+          <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 flex flex-col justify-between h-32 transition-all hover:shadow-md">
+            <h3 class="text-slate-500 text-sm font-medium uppercase tracking-wider">Rejected</h3>
+            <div id="rejected-count" class="text-4xl font-bold text-red-600 mt-2">0</div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Jobs Section -->
+      <section>
+        <div class="flex items-center justify-between mb-4">
+          <h2 class="text-2xl font-bold text-slate-800">Available Jobs</h2>
+          <span id="jobs-count-label" class="text-slate-500 font-medium">0 jobs</span>
+        </div>
+
+        <div class="flex items-center gap-3 mb-6">
+          <button
+            data-tab="all"
+            class="tab-btn px-6 py-2 rounded-lg text-sm font-medium transition-all border bg-blue-500 border-blue-500 text-white shadow-sm"
+          >
+            All
+          </button>
+          <button
+            data-tab="interview"
+            class="tab-btn px-6 py-2 rounded-lg text-sm font-medium transition-all border bg-white border-slate-200 text-slate-600 hover:bg-slate-50"
+          >
+            Interview
+          </button>
+          <button
+            data-tab="rejected"
+            class="tab-btn px-6 py-2 rounded-lg text-sm font-medium transition-all border bg-white border-slate-200 text-slate-600 hover:bg-slate-50"
+          >
+            Rejected
+          </button>
+        </div>
+
+        <!-- Content Area -->
+        <div id="jobs-container" class="grid grid-cols-1 gap-4">
+          
+        </div>
+      </section>
+    </main>
+
+    <script  src="./src/main.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </body>
+</html>
+
